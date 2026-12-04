@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Sidewalk Builder — 20 Seconds</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">🏗️</span><span>AI <b>SIDEWALK BUILDER</b></span></div>
+    <span class="duration">20-SECOND BUILD</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">AI CONSTRUCTION PROMPT GENERATOR</div>
+      <h1>Build a Sidewalk<br><span>in 20 Seconds.</span></h1>
+      <p>Create two connected, cinematic construction time-lapse prompts for Google Flow.</p>
+      <div class="hero-tags"><span>🎬 2 scenes</span><span>⏱️ 10 seconds each</span><span>📱 Vertical 9:16</span></div>
+    </section>
+
+    <section class="panel settings">
+      <div class="section-head"><div><div class="eyebrow">PROJECT SETTINGS</div><h2>Customize your build</h2></div><span class="step">01 / 02</span></div>
+      <div class="fields">
+        <label>Construction location
+          <select id="location">
+            <option value="a suburban roadside">Suburban roadside</option>
+            <option value="a busy city street">City street</option>
+            <option value="a quiet village road">Village road</option>
+            <option value="a school-zone street">School zone</option>
+            <option value="a park pathway">Park pathway</option>
+          </select>
+        </label>
+        <label>Sidewalk finish
+          <select id="finish">
+            <option value="smooth brushed concrete">Smooth brushed concrete</option>
+            <option value="neatly patterned concrete pavers">Patterned concrete pavers</option>
+            <option value="clean exposed aggregate concrete">Exposed aggregate concrete</option>
+          </select>
+        </label>
+        <label>Visual style
+          <select id="style">
+            <option value="realistic 3D cinematic construction time-lapse">Realistic 3D cinematic</option>
+            <option value="photorealistic construction documentary time-lapse">Photorealistic documentary</option>
+            <option value="high-detail architectural visualization">Architectural visualization</option>
+          </select>
+        </label>
+        <label>Video aspect ratio
+          <select id="ratio">
+            <option value="vertical 9:16">Vertical 9:16</option>
+            <option value="horizontal 16:9">Horizontal 16:9</option>
+            <option value="square 1:1">Square 1:1</option>
+          </select>
+        </label>
+        <label class="wide">Camera angle
+          <select id="camera">
+            <option value="fixed wide-angle camera at street level, same position in both scenes">Fixed wide-angle street-level camera</option>
+            <option value="slightly elevated three-quarter view, same position in both scenes">Elevated three-quarter view</option>
+            <option value="wide roadside establishing view, same position in both scenes">Wide roadside view</option>
+          </select>
+        </label>
+      </div>
+      <button class="primary" id="generate">✨ Generate 20-Second Build</button>
+    </section>
+
+    <section class="results" id="results">
+      <div class="section-head"><div><div class="eyebrow">YOUR GOOGLE FLOW PROMPTS</div><h2>Construction timeline</h2></div><span class="total">20 SEC TOTAL</span></div>
+      <article class="scene-card">
+        <div class="scene-top"><div><span class="scene-number">SCENE 01</span><h3>Prepare the Ground</h3></div><span class="time">00:00–00:10</span></div>
+        <p class="scene-desc">Site clearing, excavation, leveling, and base preparation.</p>
+        <textarea id="prompt1" readonly aria-label="Scene 1 prompt"></textarea>
+        <button class="copy" data-copy="prompt1">Copy Scene 1</button>
+      </article>
+      <article class="scene-card">
+        <div class="scene-top"><div><span class="scene-number">SCENE 02</span><h3>Pour & Complete</h3></div><span class="time">00:10–00:20</span></div>
+        <p class="scene-desc">Concrete placement, finishing, curb details, and final reveal.</p>
+        <textarea id="prompt2" readonly aria-label="Scene 2 prompt"></textarea>
+        <button class="copy" data-copy="prompt2">Copy Scene 2</button>
+      </article>
+      <button class="primary copy-all" id="copyAll">📋 Copy Both Prompts</button>
+      <p class="notice">Creative video prompts only. This is not an engineering plan, construction specification, or substitute for local accessibility and safety standards.</p>
+    </section>
+  </main>
+  <footer>AI SIDEWALK BUILDER <span>•</span> Made for creative video projects</footer>
+  <script src="script.js"></script>
+</body>
+</html>
